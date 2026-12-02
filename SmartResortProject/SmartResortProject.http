@@ -1,0 +1,6 @@
+@SmartResortProject_HostAddress = http://localhost:5145
+
+GET {{SmartResortProject_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
