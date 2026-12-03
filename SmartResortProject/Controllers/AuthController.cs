@@ -86,7 +86,7 @@ public class AuthController(
         {
             AccessToken = accessToken,
             TokenType = "Bearer",
-            ExpiresInMinutes = 15,
+            ExpiresInMinutes = 30,
 
             User = new
             {
